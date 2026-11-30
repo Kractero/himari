@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-11-29",
+    "changes": [
+      {
+        "name": "Kyrusia",
+        "seasons": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "old": false,
+        "new": true
+      }
+    ]
+  },
+  {
     "date": "2026-11-28",
     "changes": [
       {
