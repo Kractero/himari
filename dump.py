@@ -10,33 +10,39 @@ todays_date = (datetime.now() - timedelta(days=1)).strftime('%Y-%m-%d')
 
 def download_and_save_xml(url, output_file, approved_keys, iter_str):
     try:
-        os.makedirs(os.path.dirname(output_file) or '.', exist_ok=True)
-        with urlopen(Request(url, headers={'User-Agent': 'Kractero'})) as response:
-            if response.status == 200:
-                with gzip.GzipFile(fileobj=response) as gzipped_file:
-                    with open(output_file, 'wb') as xml_file:
-                        xml_file.write(b'<?xml version="1.0" encoding="utf-8"?>\n')
+        os.makedirs(os.path.dirname(output_file) or ".", exist_ok=True)
 
-                        xml_file.write(f"<{iter_str}S>\n".encode())
+        with urlopen(Request(url, headers={"User-Agent": "Kractero"})) as response:
+            if response.status != 200:
+                print(f"Failed to fetch dump: HTTP {response.status}")
+                return False
 
-                        for event, element in ET.iterparse(gzipped_file, events=("end",)):
-                            if element.tag != iter_str:
-                                continue
+            with gzip.GzipFile(fileobj=response) as gzipped_file:
+                with open(output_file, "wb") as xml_file:
+                    xml_file.write(b'<?xml version="1.0" encoding="utf-8"?>\n')
 
-                            for child in list(element):
-                                if child.tag not in approved_keys:
-                                    element.remove(child)
+                    xml_file.write(f"<{iter_str}S>\n".encode())
 
-                            xml_file.write(ET.tostring(element, encoding='utf-8'))
-                            xml_file.write(b"\n")
-                            element.clear()
+                    for event, element in ET.iterparse(gzipped_file, events=("end",)):
+                        if element.tag != iter_str:
+                            continue
 
-                        xml_file.write(f'</{iter_str}S>\n'.encode())
-                print(f'XML file downloaded and saved successfully: {output_file}')
-            else:
-                print(f'Failed to fetch dump from NationStates with status {response.status}')
+                        for child in list(element):
+                            if child.tag not in approved_keys:
+                                element.remove(child)
+
+                        xml_file.write(ET.tostring(element, encoding="utf-8"))
+                        xml_file.write(b"\n")
+                        element.clear()
+
+                    xml_file.write(f"</{iter_str}S>\n".encode())
+
+        print(f"XML file downloaded and saved successfully: {output_file}")
+        return True
+
     except Exception as e:
-        print(f'An error occurred: {e}')
+        print(f"An error occurred: {e}")
+        return False
 
 def main():
     download_and_save_xml('https://www.nationstates.net/pages/regions.xml.gz', f'data/{todays_date}-Regions.xml', ("NAME", "NUMNATIONS", "UNNATIONS", "DELEGATEVOTES", "DELEGATEAUTH", "LASTUPDATE", "FACTBOOK", "EMBASSIES"), "REGION")

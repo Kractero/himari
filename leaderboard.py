@@ -23,9 +23,9 @@ for i in range(5):
         ratelimit_reset = int(response.headers.get('RateLimit-Reset'))
 
         if ratelimit_remaining > 0:
-            sleep((ratelimit_reset / ratelimit_remaining))
+            sleep(max(1.2, ratelimit_reset / ratelimit_remaining))
         else:
-            sleep(ratelimit_reset)
+            sleep(max(1.2, ratelimit_reset))
 
 top100data = []
 
@@ -85,19 +85,19 @@ for name in top100names:
         if deck_info is not None:
             if deck_info.find('BANK') is not None:
                 deck['Bank'] = float(deck_info.find('BANK').text)
-        
+
             if deck_info.find('DECK_VALUE') is not None:
                 deck['Deck Value'] = float(deck_info.find('DECK_VALUE').text)
-        
+
             if deck_info.find('NUM_CARDS') is not None:
                 deck['Card Count'] = int(deck_info.find('NUM_CARDS').text)
-        
+
             if deck_info.find('DECK_CAPACITY_RAW') is not None:
                 deck['Deck Capacity'] = int(deck_info.find('DECK_CAPACITY_RAW').text)
 
         deck['Legendary Value Raw'] = round(legendary_value, 2)
         deck_value = float(deck_info.find('DECK_VALUE').text)
-        
+
         if deck_value == 0:
             deck['Legendary Value'] = 0.0
         else:
@@ -116,9 +116,9 @@ for name in top100names:
         ratelimit_reset = int(response.headers.get('RateLimit-Reset'))
 
         if ratelimit_remaining > 0:
-            sleep((ratelimit_reset / ratelimit_remaining))
+            sleep(max(1.2, ratelimit_reset / ratelimit_remaining))
         else:
-            sleep(ratelimit_reset)
+            sleep(max(1.2, ratelimit_reset))
 
 current_date = datetime.now().strftime('%Y-%m-%d')
 with open(f'data/{current_date}.json', 'w') as file:
