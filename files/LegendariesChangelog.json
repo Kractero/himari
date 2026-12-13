@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-12",
+    "changes": [
+      {
+        "name": "Socialist Platypus",
+        "seasons": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "old": false,
+        "new": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "changes": [
       {
