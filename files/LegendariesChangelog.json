@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-18",
+    "changes": [
+      {
+        "name": "Teaberry",
+        "seasons": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "old": false,
+        "new": true
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "changes": [
       {
