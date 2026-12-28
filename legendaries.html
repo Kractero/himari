@@ -36,7 +36,7 @@
           const row = document.createElement('tr')
           let rowStr = `<tr><td></td>`
           rowStr += `<tr><td><a target='_blank' href='https://www.nationstates.net/nation=${nation.name}/'>${nation.name}</a></td></tr>`
-          for (let season = 1; season <= 4; season++) {
+          for (let season = 1; season <= 5; season++) {
             if (nation[`S${season}`] === true) {
               rowStr += `<tr><td class="season-cell"><a target='_blank' href='https://www.nationstates.net/page=deck/card=${nation.id}/season=${season}'>&#9989</a></td></tr>`
             } else {
@@ -61,8 +61,8 @@
               const aValue = a.cells[columnIndex].innerText
               const bValue = b.cells[columnIndex].innerText
 
-              const aExists = a.cells[4].innerText === '✓'
-              const bExists = b.cells[4].innerText === '✓'
+              const aExists = a.cells[6].innerText === '✓'
+              const bExists = b.cells[6].innerText === '✓'
 
               if (bExists && !aExists) {
                 return -1
