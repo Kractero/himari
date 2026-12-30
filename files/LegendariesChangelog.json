@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-29",
+    "changes": [
+      {
+        "name": "Transnapastain",
+        "seasons": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "old": true,
+        "new": false
+      },
+      {
+        "name": "Imperium Anglorum",
+        "seasons": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "old": true,
+        "new": false
+      },
+      {
+        "name": "Kaschovia",
+        "seasons": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "old": true,
+        "new": false
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "changes": [
       {
