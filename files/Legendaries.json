@@ -36,7 +36,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Sedgistan",
@@ -55,7 +56,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Ko-oren",
@@ -74,7 +76,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Euroslavia",
@@ -83,7 +86,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Paffnia",
@@ -142,7 +146,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "SalusaSecondus",
@@ -171,7 +176,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "NewTexas",
@@ -190,7 +196,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Zwangzug",
@@ -219,7 +226,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Mousebumples",
@@ -228,7 +236,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Grays Harbor",
@@ -237,7 +246,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Transnapastain",
@@ -246,7 +256,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Crazy girl",
@@ -305,7 +316,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Stoklomolvi",
@@ -314,7 +326,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Allanea",
@@ -333,7 +346,8 @@
     "S1": false,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The Macabees",
@@ -352,7 +366,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Ardchoille",
@@ -361,7 +376,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Bears Armed",
@@ -390,7 +406,8 @@
     "S2": false,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Independent Planets",
@@ -449,7 +466,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Pogaria",
@@ -468,7 +486,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Goodnamesarerare",
@@ -477,7 +496,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "PurDunamis",
@@ -486,7 +506,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Ratateague",
@@ -505,7 +526,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Auralia",
@@ -524,7 +546,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Glen-Rhodes",
@@ -533,7 +556,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Christian Democrats",
@@ -572,7 +596,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Kelssek",
@@ -591,7 +616,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Markanite",
@@ -610,7 +636,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "ATHRETVARI",
@@ -639,7 +666,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Valinon",
@@ -648,7 +676,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Menta Lee-IL",
@@ -657,7 +686,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Whereisthatistan",
@@ -666,7 +696,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Daedra1a",
@@ -675,7 +706,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Borkistan",
@@ -684,7 +716,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Yaorozu",
@@ -693,7 +726,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Escalan Corps-Star Island",
@@ -702,7 +736,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Kundu",
@@ -711,7 +746,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Complete Bastards",
@@ -720,7 +756,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Tzuland",
@@ -729,7 +766,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Cromulent Peoples",
@@ -738,7 +776,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Look at me",
@@ -747,7 +786,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Smiley Bob",
@@ -766,7 +806,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Particle",
@@ -785,7 +826,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Old Tyrannia",
@@ -794,7 +836,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Aenglaland",
@@ -803,7 +846,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Giovenith",
@@ -812,7 +856,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Ransium",
@@ -841,7 +886,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Seven by Nine",
@@ -850,7 +896,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Stovilium",
@@ -859,7 +906,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Dutchyland",
@@ -868,7 +916,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Zurkerx",
@@ -877,7 +926,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Pax Aurea",
@@ -886,7 +936,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Ambrella",
@@ -905,7 +956,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Uniserve",
@@ -914,7 +966,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Markreich",
@@ -923,7 +976,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Undivulged Principles",
@@ -932,7 +986,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Bhang Bhang Duc",
@@ -951,7 +1006,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "G C Bakura",
@@ -960,7 +1016,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Lakanaba",
@@ -969,7 +1026,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Ferrianona",
@@ -988,7 +1046,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Aurora Islands",
@@ -997,7 +1056,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Aigania",
@@ -1036,7 +1096,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Little Flowers",
@@ -1045,7 +1106,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "GeodesicDragon",
@@ -1064,7 +1126,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Starblaydia",
@@ -1073,7 +1136,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Cavallino33",
@@ -1082,7 +1146,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Elejamie",
@@ -1091,7 +1156,8 @@
     "S1": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Southland",
@@ -1110,7 +1176,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Corsaria",
@@ -1129,7 +1196,8 @@
     "S1": false,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "G-Tech Corporation",
@@ -1158,7 +1226,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Artoonia",
@@ -1167,7 +1236,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Sunset",
@@ -1186,7 +1256,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Qvait",
@@ -1195,7 +1266,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Bananaistan",
@@ -1204,7 +1276,8 @@
     "S2": false,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Blogotopia",
@@ -1213,7 +1286,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Altmoras",
@@ -1232,7 +1306,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Sionis Prioratus",
@@ -1241,7 +1316,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Los Santos",
@@ -1250,7 +1326,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Rubyna",
@@ -1259,7 +1336,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Topid",
@@ -1278,7 +1356,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Kalessin",
@@ -1287,7 +1366,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Wickedly evil people",
@@ -1306,7 +1386,8 @@
     "S1": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "McMasterdonia",
@@ -1345,7 +1426,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Valkalan",
@@ -1354,7 +1436,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Lethen",
@@ -1383,7 +1466,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Drasnia",
@@ -1392,7 +1476,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Feux",
@@ -1411,7 +1496,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Esternial",
@@ -1420,7 +1506,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Teaberry",
@@ -1429,7 +1516,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The Centauri",
@@ -1438,7 +1526,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Alice Gardens",
@@ -1447,7 +1536,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Wopruthien",
@@ -1466,7 +1556,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Duxburian Union",
@@ -1485,7 +1576,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "HeyZay",
@@ -1494,7 +1586,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The Bruce",
@@ -1513,7 +1606,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Lancaster of Wessex",
@@ -1552,7 +1646,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "A mean old man",
@@ -1571,7 +1666,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Uelvan",
@@ -1580,7 +1676,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Saltanyas",
@@ -1589,7 +1686,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Former English Colony",
@@ -1598,7 +1696,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Audioslavia",
@@ -1607,7 +1706,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Pope Hope",
@@ -1626,7 +1726,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Trixmonia",
@@ -1635,7 +1736,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Bears Armed Mission",
@@ -1644,7 +1746,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Northern Borland",
@@ -1653,7 +1756,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Kiasu-ism",
@@ -1662,7 +1766,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The Talisman",
@@ -1671,7 +1776,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Davidianian",
@@ -1680,7 +1786,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Trotterdam",
@@ -1699,7 +1806,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "East Borland",
@@ -1708,7 +1816,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Safj",
@@ -1737,7 +1846,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Neasmyrna",
@@ -1756,7 +1866,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Nation of Quebec",
@@ -1775,7 +1886,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "ABU AMMAR",
@@ -1784,7 +1896,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Muspellheim",
@@ -1793,7 +1906,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Hesperonis",
@@ -1802,7 +1916,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Anaxphonia",
@@ -1811,7 +1926,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "North East Somerset",
@@ -1820,7 +1936,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "9003",
@@ -1829,7 +1946,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Paradise",
@@ -1838,7 +1956,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Myrth",
@@ -1857,7 +1976,8 @@
     "S2": false,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Onderkelkia",
@@ -1876,7 +1996,8 @@
     "S2": false,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Wulfhelm",
@@ -1885,7 +2006,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Psypheria",
@@ -1894,7 +2016,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Captain Woodhouse",
@@ -1913,7 +2036,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "ColdHeartedBastards",
@@ -1922,7 +2046,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Pythagosaurus",
@@ -1931,7 +2056,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "The Iron League",
@@ -1940,7 +2066,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Unibotian WA Mission",
@@ -1949,7 +2076,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Krioval",
@@ -1958,7 +2086,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Kaigi",
@@ -1967,7 +2096,8 @@
     "S1": false,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Macisikan",
@@ -1976,7 +2106,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Attempted Socialism",
@@ -1985,7 +2116,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Sentient Peoples",
@@ -1994,7 +2126,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Tenkistan",
@@ -2003,7 +2136,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Free Socialism",
@@ -2012,7 +2146,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "The Stalker",
@@ -2031,7 +2166,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Szczuropolis",
@@ -2050,7 +2186,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "The Sinistress",
@@ -2059,7 +2196,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "S_diego",
@@ -2068,7 +2206,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Mograpelandia",
@@ -2077,7 +2216,8 @@
     "S1": false,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Cashdeer",
@@ -2096,7 +2236,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Draconis Nightcrawlis",
@@ -2105,7 +2246,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Bright Angel",
@@ -2114,7 +2256,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "San Jose",
@@ -2123,7 +2266,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Godular",
@@ -2142,7 +2286,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Eaischpnaeieacgkque Bhcieaghpodsttditf",
@@ -2151,7 +2296,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Geidi Centauri Prime",
@@ -2170,7 +2316,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Kractero",
@@ -2189,7 +2336,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Benedicion",
@@ -2208,7 +2356,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Carrasastova",
@@ -2217,7 +2366,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Mindless contempt",
@@ -2226,7 +2376,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Ramaeus",
@@ -2235,7 +2386,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The-CID",
@@ -2244,7 +2396,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Tyronian Socialist State",
@@ -2253,7 +2406,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "The Grim Reaper",
@@ -2262,7 +2416,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Electrum",
@@ -2291,7 +2446,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Quintessence of Dust",
@@ -2300,7 +2456,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "A Slanted Black Stripe",
@@ -2339,7 +2496,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Tsunamy",
@@ -2348,7 +2506,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Verdant Haven",
@@ -2377,7 +2536,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Venico",
@@ -2426,7 +2586,8 @@
     "S1": false,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Kaboomlandia",
@@ -2435,7 +2596,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Baggieland",
@@ -2444,7 +2606,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Kyldellian Halon",
@@ -2503,7 +2666,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Foucaults garden",
@@ -2512,7 +2676,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Aragesh",
@@ -2531,7 +2696,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Nardin",
@@ -2550,7 +2716,8 @@
     "S2": true,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Alistia",
@@ -2579,7 +2746,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Desperaux",
@@ -2588,7 +2756,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The Free Joy State",
@@ -2597,7 +2766,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Wrapper",
@@ -2646,7 +2816,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Northern Socialist States",
@@ -2655,7 +2826,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Teutionia",
@@ -2664,7 +2836,8 @@
     "S1": false,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Sacara",
@@ -2673,7 +2846,8 @@
     "S1": false,
     "S3": true,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Lislandia",
@@ -2682,7 +2856,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Kingdom of Space",
@@ -2691,7 +2866,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Nova Hollandia",
@@ -2700,7 +2876,8 @@
     "S2": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Montagna",
@@ -2709,7 +2886,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Racoda",
@@ -2718,7 +2896,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Vancouvia",
@@ -2727,7 +2906,8 @@
     "S2": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Territorio di Nessuno",
@@ -2736,7 +2916,8 @@
     "S2": true,
     "S3": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "New Chilokver",
@@ -2745,7 +2926,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The IGER Civilization",
@@ -2754,7 +2936,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Azurius",
@@ -2783,7 +2966,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Wallenburg",
@@ -2792,7 +2976,8 @@
     "S1": false,
     "S3": true,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Gnejs",
@@ -2831,7 +3016,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Staidear",
@@ -2850,7 +3036,8 @@
     "S1": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "The Sinclarian Provinces",
@@ -2859,7 +3046,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Raionitu",
@@ -2878,7 +3066,8 @@
     "S1": true,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Frieden-und Freudenland",
@@ -2887,7 +3076,8 @@
     "S1": true,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Infinitta",
@@ -2906,7 +3096,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Pencil Sharpeners 2",
@@ -2965,7 +3156,8 @@
     "S1": true,
     "S3": true,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Solborg",
@@ -2974,7 +3166,8 @@
     "S1": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Milostein",
@@ -3053,7 +3246,8 @@
     "S1": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Sunto",
@@ -3062,7 +3256,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Choistan",
@@ -3071,7 +3266,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "The Atlae Isles",
@@ -3080,7 +3276,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "SherpDaWerp",
@@ -3119,7 +3316,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Chingis",
@@ -3158,7 +3356,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Aguaria Major",
@@ -3177,7 +3376,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The Grene Knyght",
@@ -3226,7 +3426,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Raghallaigh",
@@ -3235,7 +3436,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The Marsupial Illuminati",
@@ -3244,7 +3446,8 @@
     "S1": true,
     "S3": true,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Atsvea",
@@ -3263,7 +3466,8 @@
     "S1": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Holy Oranz",
@@ -3272,7 +3476,8 @@
     "S1": true,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Noahs Second Country",
@@ -3331,7 +3536,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Xagill",
@@ -3340,7 +3546,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Siwale",
@@ -3369,7 +3576,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Lord Dominator",
@@ -3398,7 +3606,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Quebecshire",
@@ -3447,7 +3656,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Heavens Reach",
@@ -3456,7 +3666,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Yahlia",
@@ -3505,7 +3716,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Omnistria",
@@ -3514,7 +3726,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Aerilia",
@@ -3543,7 +3756,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Kuriko",
@@ -3562,7 +3776,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Comrade Occitania",
@@ -3571,7 +3786,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Altmer Dominion",
@@ -3580,7 +3796,8 @@
     "S1": false,
     "S3": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Haku",
@@ -3599,7 +3816,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Concrete Slab",
@@ -3608,7 +3826,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Kampf Empire",
@@ -3627,7 +3846,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Seanat",
@@ -3636,7 +3856,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Unshleepd",
@@ -3675,7 +3896,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Typica",
@@ -3724,7 +3946,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Hulldom",
@@ -3733,7 +3956,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Walfo",
@@ -3752,7 +3976,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Refuge Isle",
@@ -3761,7 +3986,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Portsville",
@@ -3790,7 +4016,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Brethren",
@@ -3809,7 +4036,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Sylh Alanor",
@@ -3818,7 +4046,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Simone Republic",
@@ -3837,7 +4066,8 @@
     "S1": false,
     "S2": false,
     "exists": false,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "Jim the Baptist",
@@ -3886,7 +4116,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Ostrovskiy",
@@ -3955,7 +4186,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "The Ankhalic Vaspriot",
@@ -3984,7 +4216,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Minskiev",
@@ -4023,7 +4256,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Vylixan",
@@ -4052,7 +4286,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Barlyy",
@@ -4071,7 +4306,8 @@
     "S1": false,
     "S2": false,
     "exists": true,
-    "S4": false
+    "S4": false,
+    "S5": false
   },
   {
     "name": "PhilTech",
@@ -4080,7 +4316,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "New Anarchisticstan",
@@ -4129,7 +4366,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Dushina",
@@ -4158,7 +4396,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Millenhaal",
@@ -4197,7 +4436,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "West Barack and East Obama",
@@ -4206,7 +4446,8 @@
     "S2": false,
     "S3": false,
     "exists": true,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "TheLandOfFunFunFun",
@@ -4235,7 +4476,8 @@
     "S2": false,
     "S3": false,
     "exists": false,
-    "S4": true
+    "S4": true,
+    "S5": false
   },
   {
     "name": "Magecastle Embassy Building A5",
