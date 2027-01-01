@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-31",
+    "changes": [
+      {
+        "name": "Imperium Anglorum",
+        "seasons": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "old": false,
+        "new": true
+      },
+      {
+        "name": "Erynia and Draconia",
+        "seasons": [
+          false,
+          false,
+          true,
+          true,
+          false
+        ],
+        "old": true,
+        "new": false
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "changes": [
       {
